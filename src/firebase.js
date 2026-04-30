@@ -6,12 +6,13 @@ import { getFirestore } from "firebase/firestore"
 import {getAuth, GoogleAuthProvider} from 'firebase/auth'
 
 const firebaseConfig = {
-  apiKey: "AIzaSyBmUIXJblRGF4HTCO3hOB8MykvLOq7whUE",
-  authDomain: "project-web-kelas.firebaseapp.com",
-  projectId: "project-web-kelas",
-  storageBucket: "project-web-kelas.appspot.com",
-  messagingSenderId: "202691312352", 
-  appId: "1:202691312352:web:e82e7a494e705b2a12ee85"
+  apiKey: "AIzaSyApKB7h5Z8kPRbAN8-LO6oQli1GJ5-71Do",
+  authDomain: "webclass-3e8b8.firebaseapp.com",
+  projectId: "webclass-3e8b8",
+  storageBucket: "webclass-3e8b8.firebasestorage.app",
+  messagingSenderId: "948080216463",
+  appId: "1:948080216463:web:a94f2a26cd35981958a3fa",
+  measurementId: "G-WBWDVPZ1L1"
 
 
 };
